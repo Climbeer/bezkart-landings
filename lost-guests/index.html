@@ -72,19 +72,28 @@
 
     <main>
       <section class="px-4 pb-8 pt-8 sm:px-6 sm:pb-10 sm:pt-12 lg:px-8" aria-labelledby="hero-title">
-        <div class="mx-auto max-w-6xl">
-          <h1 id="hero-title" class="max-w-5xl text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-white sm:text-5xl lg:text-[3.5rem] lg:leading-[1.08] lg:text-balance">
-            Узнайте, какие постоянные гости перестали приходить в вашу кофейню
-          </h1>
-          <p class="mt-4 max-w-2xl text-lg leading-7 text-[#e3e7ff] sm:text-xl">
-            БезКарт помогает отслеживать повторные визиты и напоминать о себе гостям через Telegram.
-          </p>
-          <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
-            <a id="hero-link" href="https://t.me/BezKartDemoBot?start=119254835" class="inline-flex min-h-12 items-center justify-center rounded-full bg-brand-600 px-4 py-3 text-center text-base font-semibold leading-6 text-white transition hover:bg-brand-700 sm:px-6" target="_blank" rel="noopener noreferrer">
-              Посмотреть бесплатное демо в Telegram
-            </a>
-            <p class="text-sm font-medium text-[#e3e7ff]">от 3 000 ₽/мес.</p>
+        <div class="mx-auto grid max-w-6xl gap-6 lg:grid-cols-[minmax(0,1fr)_25rem] lg:items-start lg:gap-8 xl:grid-cols-[minmax(0,1fr)_27rem] xl:gap-10">
+          <div>
+            <h1 id="hero-title" class="text-4xl font-semibold leading-[1.08] tracking-[-0.03em] text-white sm:text-5xl sm:leading-[1.08] lg:text-balance xl:text-[3.5rem] xl:leading-[1.08]">
+              Узнайте, какие постоянные гости перестали приходить в вашу кофейню
+            </h1>
+            <p class="mt-4 max-w-2xl text-lg leading-7 text-[#e3e7ff] sm:text-xl">
+              БезКарт помогает отслеживать повторные визиты и напоминать о себе гостям через Telegram.
+            </p>
+            <div class="mt-5 flex flex-wrap items-center gap-x-4 gap-y-3">
+              <a id="hero-link" href="https://t.me/BezKartDemoBot?start=119254835" class="inline-flex min-h-12 items-center justify-center rounded-full bg-brand-600 px-4 py-3 text-center text-base font-semibold leading-6 text-white transition hover:bg-brand-700 sm:px-6" target="_blank" rel="noopener noreferrer">
+                Посмотреть бесплатное демо в Telegram
+              </a>
+              <p class="text-sm font-medium text-[#e3e7ff]">от 3 000 ₽/мес.</p>
+            </div>
           </div>
+          <figure class="w-full max-w-[27rem]">
+            <img id="guest-segments-report" src="../assets/bezkart-guest-segments.png" width="662" height="697" class="block h-auto w-full rounded-[1.25rem]" alt="Диаграмма и сводка по новым, активным, редким, уходящим и потерянным гостям" />
+            <figcaption class="mt-3 text-sm leading-5 text-[#e3e7ff]">
+              Пример отчёта по сегментам гостей в БезКарт
+              <span class="mt-1 block">Данные на 20 февраля 2026 года. <a href="../assets/bezkart-guest-segments.png" class="font-medium text-white underline underline-offset-4">Открыть в полном размере</a></span>
+            </figcaption>
+          </figure>
         </div>
       </section>
 
