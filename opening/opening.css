@@ -68,15 +68,18 @@ figcaption { font-size: .875rem; line-height: 1.45 }
 .mechanism { background: #faeeda; padding-top: clamp(40px, 4vw, 56px) }
 .section-intro { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .75fr); align-items: end; gap: clamp(20px, 5vw, 72px) }
 .section-intro p { max-width: 49ch }
-.workflow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .57fr); gap: clamp(28px, 6vw, 86px); align-items: center; border-top: 1px solid #c9b79c; margin-top: 34px; padding-top: 30px }
+.workflow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, .57fr); gap: clamp(28px, 6vw, 86px); align-items: start; border-top: 1px solid #c9b79c; margin-top: 34px; padding-top: 30px }
 .steps { list-style: none; margin: 17px 0 0; padding: 0; counter-reset: step }
 .steps li { counter-increment: step; display: grid; grid-template-columns: 2rem 1fr; gap: 10px; padding-block: 9px }
 .steps li + li { border-top: 1px solid #d5c5a9 }
 .steps li::before { content: counter(step, decimal-leading-zero); font-size: .85rem; font-weight: 650; color: #585041; font-variant-numeric: tabular-nums }
 .steps p { margin-top: 2px; color: var(--muted) }
-.workflow-shot { background: var(--white); padding: 22px; border: 1px solid #dacbb1; max-width: 350px; justify-self: center }
+.workflow-shot { background: var(--white); padding: 22px; border: 1px solid #dacbb1; max-width: 350px; margin-top: 15px }
 .workflow-shot img { width: 100%; max-width: 270px; margin-inline: auto }
 .workflow-shot figcaption { margin-top: 14px }
+.workflow-video { width: min(100%, 270px); justify-self: center }
+.workflow-video iframe { display: block; width: 100%; height: auto; aspect-ratio: 9 / 16; border: 0; border-radius: 4px; background: var(--pine-deep) }
+.workflow-video figcaption { margin-top: 8px; color: var(--muted) }
 
 .owner { background: var(--pine); color: var(--white) }
 .owner .section-intro p, .report-source { color: #e6ecdc }
@@ -144,7 +147,7 @@ figcaption { font-size: .875rem; line-height: 1.45 }
   .section-intro, .workflow, .faq-grid, .estimate { grid-template-columns: minmax(0, 1fr); gap: 15px }
   .workflow { margin-top: 23px; padding-top: 22px }
   .steps { margin-top: 11px }
-  .workflow-shot { justify-self: start; width: min(100%, 350px); padding: 12px }
+  .workflow-shot { width: min(100%, 350px); padding: 12px }
   .reports { grid-template-columns: minmax(0, 1fr); gap: 19px }
   .reports a { height: auto }
   .reports img { max-height: 340px; width: auto }
