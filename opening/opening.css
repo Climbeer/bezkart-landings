@@ -103,6 +103,7 @@ figcaption { font-size: .875rem; line-height: 1.45 }
 .estimate h3 { font-size: clamp(2.8rem, 5vw, 4.25rem) }
 .estimate h3 span { display: block; font: 650 1rem/1.35 var(--sans); letter-spacing: normal }
 .estimate p { color: var(--muted) }
+.estimate + .cta { margin-top: 20px }
 .faq { border-top: 1px solid var(--line) }
 .faq-grid { display: grid; grid-template-columns: minmax(0, .57fr) minmax(0, 1fr); gap: clamp(24px, 6vw, 85px) }
 .faq details { border-bottom: 1px solid var(--line); padding-block: 13px }

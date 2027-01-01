@@ -38,13 +38,13 @@
       <div class="hero-copy">
         <h1 id="hero-title"><span>Открываете кофейню?</span> Собирайте базу гостей с первой чашки</h1>
         <p>БезКарт помогает дать первым гостям повод вернуться: электронная карта с отметками за покупки и возможность пригласить их снова через Telegram.</p>
-        <a class="cta" href="https://t.me/BezKartDemoBot?start=119254835">Попробовать демо в Telegram</a>
+        <a class="cta" data-demo href="https://t.me/BezKartDemoBot?start=119254835" target="_blank" rel="noopener">Попробовать демо в Telegram</a>
         <p class="price"><strong>от 3 000 ₽/мес.</strong> Без отдельного приложения.</p>
       </div>
       <div class="hero-media">
         <div class="handoff">
           <img class="handoff-photo" src="media/coffee-handoff.jpg" width="900" height="1348" alt="Бариста подаёт чашку кофе гостье через стойку" fetchpriority="high">
-          <a class="qr-card" href="https://t.me/BezKartDemoBot?start=119254835">
+          <a class="qr-card" data-demo href="https://t.me/BezKartDemoBot?start=119254835" target="_blank" rel="noopener">
             <img src="media/demo-qr.png" width="186" height="186" alt="">
             <span>Демо по QR</span>
           </a>
@@ -129,6 +129,7 @@
           <h3>25 <span>дополнительных покупок в месяц</span></h3>
           <p>Столько покупок покроет подписку «Старт» за 3 000 ₽, если каждая действительно дополнительная покупка даёт 120 ₽ маржинального вклада после переменных затрат и бонусов. При 30 днях работы это в среднем меньше одной покупки в день. Расчёт помогает оценить порог окупаемости при своих расходах.</p>
         </div>
+        <a class="cta" data-demo href="https://t.me/BezKartDemoBot?start=119254835" target="_blank" rel="noopener">Попробовать демо в Telegram</a>
       </div>
     </section>
 
@@ -160,7 +161,7 @@
       <div class="wrap">
         <h2 id="close-title">Пусть первый визит станет началом привычки</h2>
         <p>Посмотрите демо заранее, чтобы понять, что увидит гость и что предстоит сделать бариста.</p>
-        <a class="cta" href="https://t.me/BezKartDemoBot?start=119254835">Попробовать демо в Telegram</a>
+        <a class="cta" data-demo href="https://t.me/BezKartDemoBot?start=119254835" target="_blank" rel="noopener">Попробовать демо в Telegram</a>
       </div>
     </section>
   </main>
@@ -169,5 +170,16 @@
     <strong class="wordmark">БезКарт</strong>
     <a href="https://www.pexels.com/photo/a-barista-serving-cups-of-coffee-to-a-costumer-6612644/">Фото Павла Данилюка · Pexels</a>
   </footer>
+  <script>
+    document.addEventListener('click', (event) => {
+      if (event.defaultPrevented || event.detail > 1 || !event.target.closest('a[data-demo]')) return;
+
+      try {
+        window.ym?.(108671592, 'reachGoal', 'coffee_opening_demo_click');
+      } catch {
+        // The link opens independently of Metrika.
+      }
+    });
+  </script>
 </body>
 </html>
